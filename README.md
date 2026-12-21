@@ -7,7 +7,7 @@
   <!-- TYPING SVG HEADER -->
   
   <a href="https://github.com/utkarsh1x">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&background=00000000&center=true&vCenter=true&width=700&height=50&lines=Software%20Developer%20%26%20B.Tech%20CSIT%20Student;Creator%20of%20TallyAI%20%E2%80%A2%20AI%20Accounting%20Assistant;Building%20Full-Stack%20%26%20Backend%20Software%20Products;JavaScript%20%7C%20TypeScript%20%7C%20React%20%7C%20Node.js%20%7C%20C%2B%2B" alt="Typing Header" width="600" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&background=00000000&center=true&vCenter=true&width=700&height=50&lines=Software%20Developer%20%26%20B.Tech%20CSIT%20Student;Creator%20of%20TallyAI%20%E2%80%A2%20AI%20Accounting%20Assistant;Building%20Full-Stack%20%26%20Backend%20Software%20Products;JavaScript%20%7C%20TypeScript%20%7C%20React%20%7C%20Node.js%20%7C%20C%2B%2B" alt="Typing Header" width="600"/>
   </a>
   
 
